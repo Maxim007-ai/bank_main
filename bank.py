@@ -47,7 +47,7 @@ class Счёт:
             raise ValueError("Недостаточно средств")
         self.баланс -= сумма
         self.транзакции.append(Транзакция('снятие', сумма, datetime.datetime.now()))
-        print(f"Снято {сумма} {self.валюта}. Остаток: {self.баланс} {self.валюта}")
+        print(f"✅ Внесено {сумма} {self.валюта}. Текущий баланс: {self.баланс}")
         return self.баланс
 
     def закрыть(self):
